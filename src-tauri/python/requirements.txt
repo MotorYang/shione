@@ -1,0 +1,12 @@
+funasr
+modelscope
+torch
+torchaudio
+openai
+edge-tts
+sounddevice
+numpy
+soundfile
+websockets
+pygame
+google-generativeai
